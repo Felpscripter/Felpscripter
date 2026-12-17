@@ -1,31 +1,23 @@
-<div align="center">
-  <h1>Luiz Felipe Ribeiro da Silva</h1>
-  <p>QA Engineer</p>
+# Luiz Felipe Ribeiro
 
-  <a href="https://felpscripter.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/devfeliperibeiro">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge" alt="LinkedIn"/>
-  </a>
-</div>
+**QA Engineer — Web, Mobile and API Testing**
 
-## Sobre mim
+Sergipe, Brazil · Remote (GMT-3) · English and Portuguese
 
-Atuo com qualidade de software, trabalhando principalmente com testes de aplicações web e APIs.
-No dia a dia, faço testes manuais, analiso requisitos, valido APIs, consultas SQL e comportamento da aplicação. Também estou focado em automação de testes utilizando Python, Pytest e Playwright.
-Tenho interesse em entender o software além do teste em si, incluindo código, banco de dados, ambientes e CI/CD.
+[Portfolio](https://felpscripter.github.io) · [LinkedIn](https://www.linkedin.com/in/devfeliperibeiro) · [felpscripter@gmail.com](mailto:felpscripter@gmail.com)
 
-## O que eu faço
+## About
 
-* **Automação de testes** — Python, Pytest e Playwright
-* **Testes de API** — Postman, validação de respostas e cenários
-* **Testes web** — DevTools, fluxos funcionais e investigação de problemas
-* **Banco de dados** — SQL e MySQL para validação de dados
-* **CI/CD** — Docker e GitHub Actions
-* **Versionamento** — Git e GitLab
-* **Processo** — Jira, análise de requisitos e critérios de aceitação
+QA engineer with over two years of experience. I work with the development team from the early discussion of each feature through to production releases.
 
-<div align="center">
-  <sub>Construindo software com qualidade, um teste de cada vez.</sub>
-</div>
+My approach is risk-based: I prioritize the scenarios with the greatest impact on users and investigate failures until I understand their cause, so the team can release with confidence.
+
+## Skills
+
+- **Test planning and execution** — functional, regression, exploratory, integration, smoke and acceptance testing
+- **API testing** — Postman, collections, environments, authentication, response validation and negative scenarios
+- **Web and mobile testing** — functional flows, Chrome DevTools, network traffic and application logs
+- **Database testing** — SQL and MySQL, MongoDB, business-rule and data-consistency validation
+- **CI/CD and version control** — Git, GitHub and Docker
+- **Process** — Jira, Scrum/Kanban, story points, requirements analysis and acceptance criteria
+- **Test automation** — JavaScript, TypeScript and Playwright
