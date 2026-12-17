@@ -4,7 +4,9 @@
 
 Sergipe, Brazil · Remote (GMT-3) · English and Portuguese
 
-[Portfolio](https://felpscripter.github.io) · [LinkedIn](https://www.linkedin.com/in/devfeliperibeiro) · [felpscripter@gmail.com](mailto:felpscripter@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge)](https://felpscripter.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge)](https://www.linkedin.com/in/devfeliperibeiro)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge)](mailto:felpscripter@gmail.com)
 
 ## About
 
