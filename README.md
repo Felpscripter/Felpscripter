@@ -23,3 +23,9 @@ My approach is risk-based: I prioritize the scenarios with the greatest impact o
 - **CI/CD and version control** — Git, GitHub and Docker
 - **Process** — Jira, Scrum/Kanban, story points, requirements analysis and acceptance criteria
 - **Test automation** — JavaScript, TypeScript and Playwright
+
+---
+
+<div align="center">
+  <img src="./felpscript-console-banner.gif" alt="Animated QA banner by Luiz Felipe Ribeiro: a bug is found and all tests pass" width="100%">
+</div>
